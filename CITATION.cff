@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: meta-circular
+repository-code: https://github.com/ASSERT-KTH/meta-circular
+authors:
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: 'Bootstrapping Coding Agents: The Specification Is the Program'
+  authors:
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2026
+  journal: IEEE Software
+  doi: 10.1109/MS.2026.3687051
+  url: https://arxiv.org/abs/2603.17399
+  identifiers:
+  - type: other
+    value: arXiv:2603.17399
